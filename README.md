@@ -35,6 +35,8 @@ Java로 만든 메신저를 Kotlin으로 다시 만들면서, 서버 한 대에 
 - 300ms대 API 응답 지연의 원인(Cloudflare 경유 경로)을 찾아 터널을 제거하고 20 ~ 70ms대로 단축
 - 배포 후 502 원인(Nginx의 이전 IP 사용)을 재현하고 upstream resolve로 해결
 
+**문서** [모든 API 호출이 300ms나 걸린 이유](https://github.com/Splleat/relay/blob/dev/docs/01-slow-api-response.md)
+
 **기술** Kotlin/Spring, Spring Security, Spring Data JPA, MySQL, Redis, WebSocket/STOMP, Testcontainers, TypeScript, React, Nginx, Docker, GCP
 
 **저장소** [relay](https://github.com/Splleat/relay)
